@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "supply-chain-467809",
+  "private_key_id": "2598406911885f3aec37ba026a9ca0c29484cdd6",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDkW9OoPpA2Q2P0\niXO6ZjC4bQk7SR9gNIrtsUg1WW7VNz9zY679JkCAbSJ1yY9jvYh60UvzGiFda8BZ\nllziTe7lQuq4RIzxkyO/jQO5cvYyTJFmWkML0mZVJAKWqWw7HcmQb92qZljzGnOb\n2orBtv1cr7LJnPRsRyI8nl9PZg948dLnFwXzKzcziVuWR+gxBKlj3vdOdhJn0Q2/\nF0MSKZ6h9D/DmLXVYwHmWCSNCotOP6WcZuvOBnnlyY0lQG3xFvJfcDGpcuoSCTRV\nUr32hPWIzLkWlLvZ4JLLlKdtHYX55MiKL3MZkP2DI51c7Wmyr+8afPg86sfyEWxg\n+7pkv0aDAgMBAAECggEAOCAXm9zQnf2fNg2Ia5JNPC7UW4Vj2EXhtXzilfYmpvHe\nvvILor2Bke8Azrlc7DM7tY/2XkgYVjky+/HYX2ivJBr3zJVQnNlAqoYymaRXPVKT\nU/gwTVoHe7qPhk8awkbWcREFhqmECDACpRYoD2d1yw+F3kacznYHRKXaIA4iFGPI\nL/aLwjJiyahLcg+gk35eFQBZKpQQnhcyjKO5hZZtkFR0BzYbG1ywSekjaCCgBiVg\nH/mmRw2JH/IMumGQsh8BQ/uUbjomQVFcGm22EFlUjkG3LYM+EsS37dxFwPHHIndS\nZej7Zlx5n6/bU+4vDyXHycmSL/IewjhxYzlzt222LQKBgQD8TZblHu3Mb8e9dQ4C\nwCIWJ07LhAxTLLcFkD0RZf65ATH8joQNYLEEGiW7N6vG0OVzuLVQk4J77a3Yb/zb\nCHkfD5vsTFJBUIH0xGfiJ4rrxLC2dGsBafhoeWyiQoWrmS0K0i+5JFKHpT27uC/E\nLrK4dcGaReZjY6tH8FRgMv9trwKBgQDntGt+zUKvlu2dzmfLLvX8zSkoEJwX9dFy\nBsf6U89dk/LZsI2PhRemZC1OADjFu6OyW09JcmIa2vsrcogYo6D5XktiUPvf5+ys\nEILYeFALujxEQL8txB7Tr4yzr7TRMhJj5QCipSbwTjk9uWjlaLP4d9f/w/qps8TI\n5HhbZWtdbQKBgQCRqwJp+rd1BzydSA30zJVhkQRPQEgVZYWt8p8vgmHU0rnXhTj8\nuEy7f5U1SGkm+sjfTU9x3BjEEHAEvHOSyouTwWFWxqHfD+pYNWV9DzOH+CHG1eRK\nBrLjLufnrtyaPG/jBYOEM1Jq+p5v2WHKtON+2I4U0jK4Q31KpZkxiYAsBQKBgHa7\nZmY46pYt4h9+eIOO0fC0dQWZ1VMV3TjwLqOhNN7ABK72oOPNkLvsE6cnx+/TYmPw\nFGYPniQi2Jh//SubFc8TOc/srdUj9IyLfXFN3b7UtTNIdm8OU7mn+JLPU/nrDa9w\n1u2Bcb2sZ/qwOwdrquWFDAN9OsKhYxKKuP4kr2rVAoGAGA7ju+Hq4NW34HIE3tGA\nJd6EVsUxLH3cK98kMRR1ASmr7g/xUZNLckHxrR/GyWvL1lR/COKCDsSu5SgODd7S\n9Hn6FkO9fa+WrSSiaUrcAu7E6hNwL2lo9R+6xjvt0jH6zm6zRuzmFXvfAKxNwMHv\ni3CiPTruMlyUKtOPwh9KnRc=\n-----END PRIVATE KEY-----\n",
+  "client_email": "supply-chain@supply-chain-467809.iam.gserviceaccount.com",
+  "client_id": "106499343210885051429",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/supply-chain%40supply-chain-467809.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
